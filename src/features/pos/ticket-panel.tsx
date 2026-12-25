@@ -11,6 +11,7 @@ import { useErrorText } from '@/hooks/use-error-text';
 import { formatMoney } from '@/lib/money';
 import { unwrap } from '@/lib/result';
 import { cn } from '@/lib/utils';
+import { sizeOf } from '@/lib/variant';
 import { parseDiscount, toInput, type TicketLine } from './ticket';
 import { useTicket } from './ticket-provider';
 import { Totals } from './totals';
@@ -81,14 +82,17 @@ function Line({ line, quoted, currency }: { line: TicketLine; quoted?: QuoteLine
   const { dispatch } = useTicket();
   const { item, quantity, discount } = line;
   const id = item.variantId;
+  const size = sizeOf(item.attributes);
+  const each = t('each', { price: formatMoney(item.price, item.currency) });
+  const name = size ? t('nameSize', { name: item.name, size }) : item.name; // two sizes of one product sound different
   return (
     <li>
       <div className="flex items-center gap-3.5">
         <div className="min-w-0 flex-1" title={[item.sku, ...Object.values(item.attributes)].join(', ')}>
           <p className="max-w-[200px] leading-[1.3] font-bold">{item.name}</p>
-          <p className="mt-px text-xs text-muted">{t('each', { price: formatMoney(item.price, item.currency) })}</p>
+          <p className="mt-px text-xs text-muted">{size ? t('withSize', { size, text: each }) : each}</p>
         </div>
-        <Stepper value={quantity} min={0} max={Math.max(item.left, quantity)} label={item.name}
+        <Stepper value={quantity} min={0} max={Math.max(item.left, quantity)} label={name}
           onChange={(q) => dispatch(q === 0 ? { type: 'remove', variantId: id } : { type: 'quantity', variantId: id, quantity: q })} />
         <div className="w-[60px] shrink-0 text-right">
           <p className="font-bold">{quoted ? formatMoney(quoted.lineTotal, currency) : '…'}</p>
@@ -97,7 +101,7 @@ function Line({ line, quoted, currency }: { line: TicketLine; quoted?: QuoteLine
       </div>
       {discount ? (
         <div className="mt-2.5 flex h-[54px] items-center rounded-field bg-white pr-5 pl-4 focus-within:outline-2 focus-within:outline-ink">
-          <input autoFocus inputMode="decimal" aria-label={t('discountFor', { name: item.name })} value={discount.text} maxLength={9}
+          <input autoFocus inputMode="decimal" aria-label={t('discountFor', { name })} value={discount.text} maxLength={9}
             onChange={(e) => dispatch({ type: 'discount', variantId: id, discount: { ...discount, text: e.target.value } })}
             className="h-full min-w-0 flex-1 bg-transparent font-bold outline-none" />
           {(['FIXED', 'PERCENT'] as const).map((type) => (
@@ -105,12 +109,12 @@ function Line({ line, quoted, currency }: { line: TicketLine; quoted?: QuoteLine
               onClick={() => dispatch({ type: 'discount', variantId: id, discount: { ...discount, type } })}
               className={cn('size-11 rounded-[14px] font-bold', discount.type === type && 'bg-ink text-white')}>{type === 'FIXED' ? '$' : '%'}</button>
           ))}
-          <button type="button" className="ml-3.5 text-sm text-muted" aria-label={t('removeDiscountFor', { name: item.name })}
+          <button type="button" className="ml-3.5 text-sm text-muted" aria-label={t('removeDiscountFor', { name })}
             onClick={() => dispatch({ type: 'discount', variantId: id, discount: null })}>{t('remove')}</button>
         </div>
       ) : (
         <button type="button" className="mt-5 text-sm underline underline-offset-2"
-          aria-label={t('addDiscountFor', { name: item.name })}
+          aria-label={t('addDiscountFor', { name })}
           onClick={() => dispatch({ type: 'discount', variantId: id, discount: { type: 'PERCENT', text: '' } })}>{t('addDiscount')}</button>
       )}
     </li>

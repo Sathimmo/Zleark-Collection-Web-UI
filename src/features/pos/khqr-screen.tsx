@@ -14,9 +14,9 @@ import { unwrap } from '@/lib/result';
 import { PaidActions } from './paid-actions';
 import { PaidBox, SaleTicket } from './sale-ticket';
 import { useTicket } from './ticket-provider';
-import { isPaid, type Sale } from './types';
+import { isPaid, type Sale, type Sizes } from './types';
 
-export function KhqrScreen({ sale: first, totalKhr }: { sale: Sale; totalKhr: number | null }) {
+export function KhqrScreen({ sale: first, sizes, totalKhr }: { sale: Sale; sizes: Sizes; totalKhr: number | null }) {
   const t = useTranslations('payment');
   const errorText = useErrorText();
   const router = useRouter();
@@ -63,7 +63,7 @@ export function KhqrScreen({ sale: first, totalKhr }: { sale: Sale; totalKhr: nu
           <p className="mt-6 text-center">{t('scanWith')}</p>
         </div>
       </section>
-      <SaleTicket sale={sale} totalKhr={amountKhr}>
+      <SaleTicket sale={sale} sizes={sizes} totalKhr={amountKhr}>
         {paid ? <><PaidBox sale={sale} /><PaidActions sale={sale} /></> : (
           <>
             <div role="status" className="mt-[22px] rounded-[20px] bg-white px-[18px] py-5">

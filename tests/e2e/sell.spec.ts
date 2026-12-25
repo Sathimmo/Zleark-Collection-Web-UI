@@ -29,11 +29,15 @@ test('sell with a discount, dollars and riel together', async ({ page, context }
   await page.getByRole('button', { name: /^Add Penny Loafers/ }).click();
   await page.keyboard.type('ZL-TR-002');
   await page.keyboard.press('Enter');
-  await page.getByRole('button', { name: 'Add discount to Penny Loafers' }).click();
+  const ticket = page.getByRole('region', { name: 'Ticket' });
+  await expect(ticket.getByText('Size 41, $99 each')).toBeVisible();
+  await expect(ticket.getByText('Size 32, $45 each')).toBeVisible();
+  await page.getByRole('button', { name: 'Add discount to Penny Loafers, size 41' }).click();
   await page.getByLabel('Discount for Penny Loafers').fill('10');
   await page.getByRole('radio', { name: 'Cash' }).or(page.getByRole('button', { name: 'Cash', exact: true })).first().click();
   await page.getByRole('button', { name: 'Take cash for $134.10' }).click();
   await expect(page).toHaveURL(/\/staff\/sell\/cash\//, { timeout: 15_000 });
+  await expect(ticket.getByText('Size 32, 1 x $45')).toBeVisible();
   const finish = page.getByRole('button', { name: 'Finish sale' });
   await expect(finish).toBeDisabled();
   await page.getByRole('button', { name: '$100' }).click();
@@ -63,6 +67,7 @@ test('sell with KHQR: the page sees the payment by itself', async ({ page }) => 
   await page.getByRole('button', { name: /^Add Brogue Derby Shoes/ }).click();
   await page.getByRole('button', { name: 'Show KHQR for $119' }).click();
   await expect(page.getByRole('img', { name: 'KHQR code to pay' })).toBeVisible({ timeout: 15_000 });
+  await expect(page.getByText('Size 42, 1 x $119')).toBeVisible();
   await page.getByRole('button', { name: 'Check payment' }).click();
   await expect(page.getByText('No payment yet.')).toBeVisible();
   const saleId = page.url().split('/').pop()!;

@@ -13,13 +13,13 @@ import { cn } from '@/lib/utils';
 import { PaidActions } from './paid-actions';
 import { PaidBox, SaleTicket } from './sale-ticket';
 import { useTicket } from './ticket-provider';
-import { isPaid, type Sale } from './types';
+import { isPaid, type Sale, type Sizes } from './types';
 
 const DOLLARS = [1, 5, 10, 20, 50, 100];
 const RIEL = [1_000, 5_000, 10_000, 20_000, 50_000, 100_000];
 const NOTHING = { receivedUsd: 0, receivedKhr: 0 };
 
-export function CashScreen({ sale: first, totalKhr }: { sale: Sale; totalKhr: number | null }) {
+export function CashScreen({ sale: first, sizes, totalKhr }: { sale: Sale; sizes: Sizes; totalKhr: number | null }) {
   const t = useTranslations('payment');
   const errorText = useErrorText();
   const router = useRouter();
@@ -65,7 +65,7 @@ export function CashScreen({ sale: first, totalKhr }: { sale: Sale; totalKhr: nu
         <NoteGroup title={t('dollarNotes')} disabled={paid} notes={DOLLARS} label={(n) => formatUsd(n)} onAdd={(n) => add('receivedUsd', n)} />
         <NoteGroup title={t('rielNotes')} disabled={paid} notes={RIEL} label={(n) => n.toLocaleString('en-US')} onAdd={(n) => add('receivedKhr', n)} />
       </section>
-      <SaleTicket sale={sale} totalKhr={totalKhr}>
+      <SaleTicket sale={sale} sizes={sizes} totalKhr={totalKhr}>
         {paid && <PaidBox sale={sale} />}
         <div aria-live="polite" className={cn('mt-[22px] rounded-[20px] px-[18px] py-[18px]', change ? 'bg-good-soft' : 'bg-white', !paid && !none && !fresh && 'opacity-60')}>
           <p className="font-bold">{t('giveBack')}</p>

@@ -45,7 +45,7 @@
 - 2026-12-25: `web/` lives in the backend repo, on branch `web`, in its own worktree.
 - 2026-12-25: yes to a log out endpoint and to an endpoint that calculates cash change without saving.
 - 2026-12-25: the container `spring_backend` (another project, port 8080) may be stopped.
-- 2026-12-25: Sell cards show the size (top right), which is not in Figma. Question 2 is answered.
+- 2026-12-25: Sell cards (top right) and the ticket lines on Sell, Cash and KHQR show the size, which is not in Figma. Question 2 is answered.
 - 2026-12-25: work goes on only in `Zleark-Collection-Web-UI`. `Zleark-Collection-API` is only read, never changed.
 - 2026-12-25: the whole backend API is written down in `docs/api/`.
 - Backend log out and cash change preview: done, tested, commit 6a138d4.

@@ -15,4 +15,6 @@ export type Sale = {
 };
 export type KhqrPayment = { qr: string; amountUsd: number | null; amountKhr: number | null; expiresAt: string | null };
 export type CashQuote = { enough: boolean; valueUsd: number | null; valueKhr: number | null; changeUsd: number | null; changeKhr: number | null };
+/** The size of each line, by variantId. The sale itself does not have it. */
+export type Sizes = Record<string, string>;
 export const isPaid = (sale: Sale) => sale.status === 'PAID' || sale.status === 'COMPLETED';

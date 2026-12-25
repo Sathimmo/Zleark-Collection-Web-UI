@@ -35,10 +35,12 @@ async function rielTotal(sale: Sale): Promise<number | null> {
 
 export async function KhqrPage({ saleId, base }: { saleId: string; base: string }) {
   const [t, sale] = await Promise.all([getTranslations('payment'), openSale(saleId, 'KHQR', base)]);
-  return <><PageTitle title={t('khqrTitle')} text={t('khqrText')} back={{ href: base, label: t('back') }} /><KhqrScreen sale={sale} totalKhr={await rielTotal(sale)} /></>;
+  const [sizes, totalKhr] = await Promise.all([pos.saleSizes(sale), rielTotal(sale)]);
+  return <><PageTitle title={t('khqrTitle')} text={t('khqrText')} back={{ href: base, label: t('back') }} /><KhqrScreen sale={sale} sizes={sizes} totalKhr={totalKhr} /></>;
 }
 
 export async function CashPage({ saleId, base }: { saleId: string; base: string }) {
   const [t, sale] = await Promise.all([getTranslations('payment'), openSale(saleId, 'CASH', base)]);
-  return <><PageTitle title={t('cashTitle')} text={t('cashText')} back={{ href: base, label: t('back') }} /><CashScreen sale={sale} totalKhr={await rielTotal(sale)} /></>;
+  const [sizes, totalKhr] = await Promise.all([pos.saleSizes(sale), rielTotal(sale)]);
+  return <><PageTitle title={t('cashTitle')} text={t('cashText')} back={{ href: base, label: t('back') }} /><CashScreen sale={sale} sizes={sizes} totalKhr={totalKhr} /></>;
 }

@@ -1,7 +1,8 @@
 import 'server-only';
 import { api, apiResponse } from '@/lib/api';
 import type { components } from '@/types/api/pos';
-import type { CashQuote, KhqrPayment, Sale, SellItem, TicketLineInput, TicketQuote } from '@/features/pos/types';
+import type { CashQuote, KhqrPayment, Sale, SellItem, Sizes, TicketLineInput, TicketQuote } from '@/features/pos/types';
+import { sizeOf } from '@/lib/variant';
 import { resolveVariants } from './catalog.service';
 import { listAll, type Page } from './page';
 
@@ -76,6 +77,11 @@ export async function createSale(key: string, lines: TicketLineInput[], paymentM
 }
 export async function getSale(id: string): Promise<Sale> {
   return toSale(await api<S['SaleResponse']>(`/pos/sales/${id}`));
+}
+/** The payment must go on when the sizes cannot be read, so a problem here only leaves them out. */
+export async function saleSizes(sale: Sale): Promise<Sizes> {
+  const variants = await resolveVariants(sale.lines.map((l) => l.variantId)).catch(() => null);
+  return Object.fromEntries([...(variants ?? [])].flatMap(([id, v]) => { const size = sizeOf(v.attributes); return size ? [[id, size]] : []; }));
 }
 export async function checkPayment(id: string): Promise<Sale> {
   return toSale(await api<S['SaleResponse']>(`/pos/sales/${id}/check-payment`, { method: 'POST' }));

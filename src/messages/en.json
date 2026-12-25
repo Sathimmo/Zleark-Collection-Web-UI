@@ -16,7 +16,7 @@
     "all": "All", "left": "{count} left", "addItem": "Add {name}, {price}, {left} left, {details}", "searching": "Searching…",
     "nothingFound": "Nothing found", "nothingFoundText": "Try another name or scan the code again.", "noProducts": "No products here yet",
     "noProductsText": "Products with a price show up here.", "notInList": "This product has no stock or price in the shop. Reload the page if it is new.",
-    "ticket": "Ticket", "clear": "Clear", "each": "{price} each", "was": "was {price}", "addDiscount": "Add discount",
+    "ticket": "Ticket", "clear": "Clear", "each": "{price} each", "withSize": "Size {size}, {text}", "nameSize": "{name}, size {size}", "was": "was {price}", "addDiscount": "Add discount",
     "addDiscountFor": "Add discount to {name}", "discountFor": "Discount for {name}", "removeDiscountFor": "Remove the discount of {name}",
     "dollars": "Discount in dollars", "percent": "Discount in percent", "remove": "Remove", "badDiscount": "Type a number above 0. Percent can be 100 at most.",
     "beforeDiscount": "Before discount", "discount": "Discount", "total": "Total", "howToPay": "How to pay", "KHQR": "KHQR", "CASH": "Cash",
