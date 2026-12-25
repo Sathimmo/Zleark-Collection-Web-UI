@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+/* Values read from Figma. Use these names, not hex values, in components. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-ink: #1c1c1c;
+  --color-muted: #5c5c5c;
+  --color-panel: #f5f5f6;
+  --color-line: #e2e2e4;
+  --color-bar: #a3a2a7;
+  --color-good: #2f6b4f;
+  --color-good-soft: #e3efe8;
+  --color-faint: #707072;
+  --color-low: #8a5a12;
+  --color-bad: #a33a2c;
+
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-instrument), ui-sans-serif, sans-serif;
+
+  --text-*: initial;
+  --text-xs: 14px;
+  --text-xs--line-height: 1.22;
+  --text-sm: 15px;
+  --text-sm--line-height: 1.22;
+  --text-base: 16px;
+  --text-base--line-height: 1.22;
+  --text-lg: 18px;
+  --text-lg--line-height: 1.22;
+  --text-heading: 26px;
+  --text-heading--line-height: 1.2;
+  --text-total: 40px;
+  --text-total--line-height: 1.22;
+  --text-title: 48px;
+  --text-title--line-height: 1.2;
+
+  --text-display: 56px;
+  --text-display--line-height: 1.04;
+  --text-display--letter-spacing: -0.03em;
+  --text-section: 28px;
+  --text-section--line-height: 1.2;
+  --text-section--letter-spacing: -0.02em;
+  --radius-field: 16px;
+  --radius-card: 24px;
+  --radius-panel: 36px;
+}
+
+@layer base {
+  html { background: var(--color-white); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+  body { font-family: var(--font-sans); font-size: 16px; line-height: 1.22; }
+  button, [role='button'] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
+  .bg-ink:focus-visible { outline-offset: 3px; }
+  input::placeholder { color: var(--color-muted); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Labels: on paper only the labels, on screen never. */
+.print-only { display: none; }
+@media print {
+  body:has(> .print-only) > :not(.print-only) { display: none !important; }
+  .print-only { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .print-only > * { break-inside: avoid; }
+}

@@ -1,0 +1,13 @@
+/node_modules
+/.next
+/out
+/.backend
+/coverage
+/test-results
+/playwright-report
+/tests/.auth
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env*.local
+.DS_Store

@@ -1,0 +1,190 @@
+{
+  "common": {
+    "less": "One less", "more": "One more", "quantityOf": "Quantity of {name}", "tryAgain": "Try again",
+    "errorTitle": "This page did not load", "errorText": "Check the connection and try again."
+  },
+  "nav": { "brand": "Z'Leerk", "home": "Home", "orders": "Orders", "products": "Products", "staff": "Staff", "admin": "Admin", "sell": "Sell", "stock": "Stock", "logOut": "Log out" },
+  "login": {
+    "title": "Welcome back", "text": "Log in to keep shopping.", "username": "Username or email", "usernameHint": "you@email.com",
+    "password": "Password", "passwordHint": "Your password", "forgot": "Forgot password?", "show": "Show", "hide": "Hide", "submit": "Log in",
+    "newHere": "New here?", "create": "Create an account", "side": "Your cart, saved pieces and receipts are waiting for you.",
+    "needUsername": "Type your username or email.", "needPassword": "Type your password.",
+    "needEmail": "Type your email here first, then press Forgot password.", "sent": "If this email has an account, we sent a link to make a new password."
+  },
+  "sell": {
+    "title": "New sale", "products": "Products", "scan": "Scan a barcode or QR code, or search", "scannerReady": "Scanner ready", "categories": "Categories",
+    "all": "All", "left": "{count} left", "addItem": "Add {name}, {price}, {left} left, {details}", "searching": "Searching…",
+    "nothingFound": "Nothing found", "nothingFoundText": "Try another name or scan the code again.", "noProducts": "No products here yet",
+    "noProductsText": "Products with a price show up here.", "notInList": "This product has no stock or price in the shop. Reload the page if it is new.",
+    "ticket": "Ticket", "clear": "Clear", "each": "{price} each", "was": "was {price}", "addDiscount": "Add discount",
+    "addDiscountFor": "Add discount to {name}", "discountFor": "Discount for {name}", "removeDiscountFor": "Remove the discount of {name}",
+    "dollars": "Discount in dollars", "percent": "Discount in percent", "remove": "Remove", "badDiscount": "Type a number above 0. Percent can be 100 at most.",
+    "beforeDiscount": "Before discount", "discount": "Discount", "total": "Total", "howToPay": "How to pay", "KHQR": "KHQR", "CASH": "Cash",
+    "showKhqr": "Show KHQR for {total}", "takeCash": "Take cash for {total}", "counting": "Counting…",
+    "emptyTicket": "No products yet", "emptyTicketText": "Scan a product or press one on the left.",
+    "lineDetail": "{quantity} x {price}", "lineOff": ", {off} off"
+  },
+  "payment": {
+    "back": "Back to sale", "khqrTitle": "KHQR payment", "khqrText": "Turn the screen so the customer can scan.", "khqr": "KHQR", "shopName": "Z'Leerk",
+    "scanWith": "Scan with any bank app that takes KHQR", "qrLabel": "KHQR code to pay", "making": "Making the code…", "newCode": "Show a new code",
+    "tryAgain": "Try again", "waiting": "Waiting for payment", "codeWorks": "This code works for 5 minutes.", "codeWorksFor": "This code works for {time} minutes.",
+    "codeEnded": "This code has ended", "codeEndedText": "Show a new code to pay.", "cancelled": "This sale was cancelled",
+    "check": "Check payment", "notYet": "No payment yet. Ask the customer to finish in the bank app.", "cashInstead": "Take cash instead",
+    "cashTitle": "Cash payment", "cashText": "Press each note the customer gives you.", "customerGave": "Customer gave", "exact": "Exact amount", "clear": "Clear",
+    "dollarNotes": "Dollar notes", "rielNotes": "Riel notes", "giveBack": "Give back", "orKhr": "or {amount}", "pressNotes": "Press the notes first.",
+    "notEnough": "Not enough yet.", "finish": "Finish sale", "khqrInstead": "Use KHQR instead",
+    "received": "Payment received", "orderNumber": "Order {number}", "newSale": "New sale", "printReceipt": "Print receipt"
+  },
+  "stock": {
+    "title": "Stock", "text": "Shop and warehouse", "receive": "Receive goods", "move": "Move stock", "count": "Count stock", "show": "Show",
+    "all": "All {count}", "low": "Low {count}", "soldOut": "Sold out {count}", "product": "Product", "SHOP": "Shop", "WAREHOUSE": "Warehouse",
+    "held": "Held for orders", "canSell": "Can sell", "status": "Status", "statusGood": "Good", "statusLow": "Low", "statusSoldOut": "Sold out",
+    "empty": "No stock yet", "emptyText": "Receive goods to add the first pieces.", "noneHere": "Nothing here", "noneHereText": "No product has this status.",
+    "back": "Back to stock", "scan": "Scan or search a product", "products": "Products", "results": "Search results", "searching": "Searching…",
+    "notFound": "Nothing found. Try another name or scan the code again.", "remove": "Remove", "removeItem": "Remove {name}", "pieces": "Pieces", "piecesOf": "Pieces of {name}",
+    "fromTo": "{place} {before} to {after}", "listEmpty": "No products yet", "listEmptyText": "Scan a product or type its name.",
+    "receiveText": "Add what the supplier just brought.", "delivery": "This delivery", "supplier": "Supplier", "supplierHint": "Supplier name", "needSupplier": "Type the name of the supplier.",
+    "putIn": "Put it in", "add": "Add to stock", "added": "{count, plural, one {# piece was} other {# pieces were}} added. The numbers change in a moment.",
+    "moveText": "Send pieces between the shop and the warehouse.", "thisMove": "This move", "from": "From", "to": "To", "swap": "Swap places",
+    "moved": "{count, plural, one {# piece was} other {# pieces were}} moved.", "tooMany": "Only {count, plural, one {# piece} other {# pieces}} can be moved.",
+    "countText": "Count what is on the shelf and type the number.", "countScan": "Scan or search to find a product", "inSystem": "In system", "counted": "Counted",
+    "difference": "Difference", "countedOf": "Counted pieces of {name}", "thisCount": "This count", "where": "Where are you counting?", "progress": "{done} of {all}",
+    "missing": "Missing", "extra": "Extra", "why": "Why is it different?", "lost": "Lost", "damaged": "Damaged", "notSure": "Not sure", "save": "Save count",
+    "saved": "The count is saved.", "notCounted": "not counted"
+  },
+  "shop": {
+    "brand": "Z'Leerk", "categories": "Categories", "search": "Search", "account": "My account", "cartWith": "Cart, {count, plural, one {# item} other {# items}}",
+    "comeTry": "Come try it on.", "directions": "Get directions", "addressLine": "{address}. Every day, 9 AM to 9 PM.", "payWith": "Pay with KHQR, ABA PayWay or card",
+    "added": "Added to your cart", "buyNow": "Buy now", "buyItem": "Buy now: {name}", "addItem": "Add {name} to the cart", "chooseItem": "Choose a size of {name}", "soldOut": "Sold out",
+    "allProducts": "All products", "searchHint": "Search jackets, sneakers, linen, navy...", "all": "All {count}", "filters": "Filters", "any": "Any",
+    "size": "Size", "colour": "Colour", "price": "Price", "sort": "Sort", "under": "Under ${max}", "over": "${min} and more", "between": "${min} to ${max}",
+    "popular": "Most popular", "newest": "Newest", "cheap": "Lowest price", "expensive": "Highest price",
+    "results": "{count, plural, one {# product} other {# products}}", "nothingFound": "Nothing found", "nothingFoundText": "Try another word or take off a filter.",
+    "picture": "Picture {number}", "notForSale": "This product is not for sale right now.", "sizeGuide": "Size guide", "sizeSoldOut": "{size}, sold out",
+    "addToCart": "Add to cart", "inStore": "In store", "inStockToday": "In stock, try it today", "delivery": "Delivery", "feeAtCheckout": "Fee shown at checkout",
+    "payment": "Payment", "payments": "KHQR, ABA PayWay or card", "breadcrumb": "You are here", "home": "Home", "wearWith": "Wear it with"
+  },
+  "landing": {
+    "hero": "Suit up.\nOr don't.", "heroText": "Blazers with sneakers. Chinos with a biker jacket. Mix it your way.", "shopNow": "Shop now", "findStore": "Find a store",
+    "byCategory": "Shop by category", "from": "From {price}", "popular": "Everyone wants these", "viewAll": "View all {count}",
+    "look": "One look.\nOne tap.", "lookText": "Bomber, chinos and court sneakers, ready to wear together.", "addAll": "Add all three"
+  },
+  "cart": {
+    "title": "Your cart", "items": "{count, plural, one {# item} other {# items}}", "empty": "Your cart is empty", "emptyText": "Pieces you add show up here.",
+    "summary": "Summary", "delivery": "Delivery", "atCheckout": "Shown at checkout", "total": "Total", "checkout": "Go to checkout", "keepShopping": "Keep shopping",
+    "alsoLike": "You might also like", "save": "Save {name} for later", "unsave": "Take {name} off your saved pieces", "remove": "Remove {name}",
+    "notSold": "No longer sold. Remove it to go on.", "soldOut": "Sold out. Remove it to go on."
+  },
+  "checkout": {
+    "title": "Checkout", "details": "Your details", "name": "Name", "nameHint": "Your name", "phone": "Phone", "phoneHint": "012 345 678",
+    "how": "How do you want it?", "delivery": "Delivery", "deliveryText": "To your address", "pickup": "Pick up", "pickupText": "At the store, free",
+    "address": "Address", "addressHint": "House, street, sangkat, khan", "pay": "How do you want to pay?",
+    "KHQR": { "name": "KHQR", "text": "Scan with any Bakong bank app" }, "ABA_PAYWAY": { "name": "ABA PayWay", "text": "Pay in the ABA app" },
+    "CARD": { "name": "Card", "text": "Visa or Mastercard" }, "CASH": { "name": "Cash", "text": "When you pick up in store" },
+    "order": "Your order", "coupon": "Coupon code", "apply": "Apply", "items": "Items", "discount": "Discount", "total": "Total", "payButton": "Pay {total} with {method}",
+    "counting": "Counting…", "hold": "We hold your items for 15 minutes while you pay.", "notReady": "{method} is not ready online yet. Choose KHQR.",
+    "needName": "Type your name.", "needPhone": "Type your phone number.", "needAddress": "Type house, street, sangkat and khan, with commas between."
+  },
+  "scan": {
+    "payWith": "Pay Z'Leerk with KHQR", "qrLabel": "KHQR code to pay", "making": "Making the code…", "ended": "The time has ended. Nothing is charged.", "timeLeft": "Time left",
+    "title": "Scan to pay", "step1": "Open your bank app", "step1Text": "ABA, ACLEDA, Wing or any app that supports KHQR.", "step2": "Scan the code", "step2Text": "The amount is filled in for you.",
+    "step3": "Confirm in your app", "step3Text": "This page changes by itself when the payment arrives.", "save": "Save the QR code", "another": "Pay another way",
+    "hold": "We hold your items until the time runs out. After that, the order is cancelled and nothing is charged."
+  },
+  "done": {
+    "title": "Payment received", "text": "Thank you. We are packing your order now.", "waiting": "Checking your payment", "waitingText": "This page changes by itself when the payment arrives.",
+    "order": "Order {number}", "paidWith": "Paid {total} with {method}", "delivery": "Delivery", "receipt": "Download receipt", "keepShopping": "Keep shopping",
+    "methods": { "KHQR": "KHQR", "ABA_PAYWAY": "ABA PayWay", "CARD": "card", "CASH": "cash" }
+  },
+  "receipt": {
+    "title": "Your receipt", "text": "Save it to your phone or computer, or print it.", "pdf": "Save as PDF", "image": "Save as image", "print": "Print",
+    "failed": "The receipt could not be saved. Try again, or print it.", "brand": "Z'Leerk", "paid": "Paid", "order": "Order", "date": "Date", "paidWith": "Paid with",
+    "pieces": "{count, plural, one {# piece} other {# pieces}}", "items": "Items", "discount": "Discount", "delivery": "Delivery", "total": "Total", "thanks": "Thank you for shopping with us.",
+    "methods": { "KHQR": "KHQR", "ABA_PAYWAY": "ABA PayWay", "CARD": "Card", "CASH": "Cash" }
+  },
+  "account": {
+    "join": "Join Z'Leerk", "joinText": "Takes a minute. Then checkout is faster every time.", "firstName": "First name", "lastName": "Last name", "username": "Username",
+    "usernameHint": "Pick a username", "phoneOptional": "Phone (optional)", "phoneHint": "012 345 678", "email": "Email", "emailHint": "you@email.com", "password": "Password",
+    "passwordHint": "Make a password", "passwordRule": "At least 8 characters, and not the same as your username.", "show": "Show", "hide": "Hide", "create": "Create account",
+    "haveAccount": "Already have an account?", "logIn": "Log in", "side": "Save the pieces you like and find every receipt in one place.",
+    "needThis": "Fill this in.", "tooLong": "This is too long.", "badPhone": "Check the phone number.", "badUsername": "Use 3 to 64 letters, numbers, dots, dashes or underscores.",
+    "badEmail": "Check the email.", "shortPassword": "Use at least 8 characters.", "passwordIsUsername": "The password cannot be the same as the username.",
+    "title": "My account", "orders": "Orders", "saved": "Saved", "details": "My details", "noOrders": "No orders yet", "noOrdersText": "Your orders and receipts show up here.",
+    "noSaved": "Nothing saved yet", "noSavedText": "Press the heart in your cart to save a piece.", "receipt": "Receipt", "receiptOf": "Receipt of {number}", "pay": "Pay", "payOf": "Pay {number}",
+    "view": "View", "viewItem": "View {name}", "notSold": "No longer sold", "soldOut": "Sold out", "save": "Save", "savedDetails": "Your details are saved.",
+    "steps": { "waiting": "Not paid yet", "paid": "Paid", "packed": "Packed", "onTheWay": "On the way", "delivered": "Delivered", "pickedUp": "Picked up", "cancelled": "Cancelled" }
+  },
+  "today": {
+    "title": "Today", "download": "Download report", "sales": "Sales", "salesText": "Online and in store", "inStore": "In store", "inStoreText": "At the counter",
+    "online": "Online", "onlineText": "Website", "orders": "Orders", "average": "{amount} on average", "noOrders": "No orders yet", "week": "Last 7 days", "total": "Total",
+    "needs": "Needs you", "toPack": "{count, plural, one {# order} other {# orders}} to pack", "toPackText": "Paid and waiting", "view": "View",
+    "low": "{count, plural, one {# product is} other {# products are}} low", "and": " and ", "others": "{names} and {count} more", "check": "Check",
+    "ideas": "{count, plural, one {# new price idea} other {# new price ideas}}", "ideasText": "New costs came in", "review": "Review",
+    "refunds": "{count, plural, one {# refund} other {# refunds}} to approve", "open": "Open", "nothing": "All done", "nothingText": "Nothing waits for you right now.",
+    "missing": "Some numbers did not load. Reload the page in a moment.", "latest": "Latest orders", "order": "Order", "where": "Where", "paidWith": "Paid with", "status": "Status",
+    "methods": { "KHQR": "KHQR", "ABA_PAYWAY": "ABA PayWay", "CARD": "Card", "CASH": "Cash" },
+    "steps": { "waiting": "Not paid", "paid": "Paid", "packed": "Packing", "onTheWay": "On the way", "delivered": "Done", "pickedUp": "Done", "cancelled": "Cancelled" }
+  },
+  "orders": {
+    "title": "Orders", "text": "Pack, send and refund.", "tabs": { "pack": "To pack {count}", "way": "On the way {count}", "done": "Done {count}", "refunds": "Refunds {count}" },
+    "empty": { "pack": "Nothing to pack", "way": "Nothing on the way", "done": "No finished orders yet", "refunds": "No refunds to decide" },
+    "order": "Order", "paidWith": "Paid with", "total": "Total", "status": "Status", "open": "Open", "openNow": "Open now", "openOrder": "Open {number}",
+    "delivery": "Delivery", "pickup": "Pick up in store", "pickupText": "The customer comes to the shop.", "methods": { "KHQR": "KHQR", "ABA_PAYWAY": "ABA PayWay", "CARD": "Card", "CASH": "Cash" },
+    "steps": { "TO_PACK": "Paid", "PACKED": "Packing", "ON_THE_WAY": "On the way", "READY_FOR_PICKUP": "Ready", "DONE": "Done", "REFUND_WAITING": "Refund", "REFUND_APPROVED": "Approved" },
+    "pack": "Start packing", "send": "Send it", "delivered": "Delivered", "pickedUp": "Picked up", "approve": "Refund {amount}", "refuse": "Refuse", "refuseWhy": "Why not? The customer reads this.",
+    "refundWhy": "Why the customer wants a refund", "onlyAdmin": "Only an admin can decide this.", "sendBack": "Approved. Send {amount} back to the customer from the bank app."
+  },
+  "products": {
+    "title": "Products and prices", "text": "Pick a product to change its price.", "add": "Add product", "product": "Product", "cost": "Cost", "price": "Price", "edit": "Edit", "editing": "Editing",
+    "editItem": "Edit the price of {name}", "empty": "No products yet", "emptyText": "Add the first product.", "priceUsd": "Price in dollars", "riel": "Price in riel", "keep": "You keep",
+    "lowest": "Lowest allowed", "suggested": "Suggested {price}", "costPlus": "Cost plus {percent}%", "fromCost": "From the new cost", "useIt": "Use it", "save": "Save price", "saved": "The price is saved.",
+    "back": "Back to products", "addTitle": "Add product", "addText": "Fill this in and the price QR is made for you.", "photo": "Product photo", "photoText": "JPG or PNG, square works best",
+    "upload": "Upload photo", "name": "Product name", "category": "Category", "sellingPrice": "Selling price", "sizes": "How many of each size", "qr": "Price QR",
+    "qrText": "Staff scan it at the till to add the product.", "brand": "Z'Leerk", "qrOf": "QR code of {sku}", "labels": "{count, plural, one {# label} other {# labels}}",
+    "labelsText": "One for each piece", "labelsLater": "One for each piece, after saving", "print": "Print labels", "saveProduct": "Save product", "productSaved": "The product is saved. You can print the labels now.",
+    "needName": "Type the name of the product.", "needCost": "Type what it costs you.", "needPrice": "Type a price above $0.", "noCategories": "There is no category yet. Ask an admin."
+  },
+  "staffPage": {
+    "title": "Staff", "text": "Choose what each person can do.", "add": "Add staff", "name": "Name", "role": "Role", "canDo": "Can do", "status": "Status", "edit": "Edit", "editPerson": "Edit {name}",
+    "active": "Active", "off": "Turned off", "cannot": "Cannot log in", "empty": "No staff yet", "emptyText": "Add the first person.", "back": "Back to staff",
+    "roles": { "SUPER_ADMIN": "Super admin", "ADMIN": "Admin", "STORE_MANAGER": "Store manager", "CASHIER": "Cashier", "INVENTORY_CLERK": "Inventory clerk" },
+    "does": { "SUPER_ADMIN": "Everything", "ADMIN": "Everything", "STORE_MANAGER": "Prices and stock", "CASHIER": "Sell and take payment", "INVENTORY_CLERK": "Receive, move and count stock" },
+    "addText": "Pick a role and they only see what they need.", "fullName": "Full name", "phone": "Phone number", "email": "Email", "mail": "They get an email to make their own password.",
+    "added": "{name} is added and gets an email now.", "addedNoMail": "{name} is added, but the email was not sent. They can press Forgot password on the log in page.",
+    "editTitle": "Edit staff", "editText": "Change their role or details, then save.", "emailFixed": "The email cannot be changed.", "save": "Save changes", "saved": "The changes are saved.",
+    "turnOff": "Turn account off", "turnOn": "Turn account on", "turnedOff": "The account is off. They cannot log in.", "turnedOn": "The account is on again.",
+    "needName": "Type the first and last name.", "needPhone": "Type the phone number.", "needEmail": "Check the email.", "tooLong": "This is too long."
+  },
+  "errors": {
+    "NOT_PACKED": "Pack this order first.", "NOT_SENT": "Send this order first.", "REFUND_IN_PROGRESS": "The customer asked for a refund. Decide that first.",
+    "REFUND_NOT_ALLOWED": "This order cannot be refunded.", "REFUND_REQUEST_NOT_FOUND": "This refund was not found.", "REFUND_REQUEST_DECIDED": "Somebody already decided this refund.",
+    "PRICE_BELOW_MINIMUM": "This price is below the lowest allowed.", "OVERRIDE_NOT_ALLOWED": "Your account cannot go below the lowest allowed price.", "SKU_ALREADY_EXISTS": "This product number was just used. Reload the page and try again.",
+    "INVALID_VARIANT_ATTRIBUTES": "A size is not set up in the shop yet. Ask an admin.", "UNSUPPORTED_FILE": "Use a JPG or PNG photo.", "FILE_TOO_LARGE": "This photo is too big. Use one below 8 MB.", "STORAGE_UNAVAILABLE": "The photo could not be saved. Try again.",
+    "ROLE_CHANGE_NOT_ALLOWED": "Only a super admin can change admins.", "SELF_MODIFICATION_NOT_ALLOWED": "You cannot change your own role or turn yourself off.", "LAST_SUPER_ADMIN": "The last super admin must stay.",
+    "USER_NOT_FOUND": "This person was not found.",
+    "CART_EMPTY": "Your cart is empty.", "CART_FULL": "Your cart is full.", "COUPON_INVALID": "This coupon code does not work for this order.", "COUPON_NOT_FOUND": "This coupon code was not found.",
+    "PROVINCE_NOT_SERVED": "We do not deliver there yet. Pick up at the store is free.", "MIXED_CURRENCIES": "Products in dollars and in riel cannot be bought together.",
+    "INVALID_ORDER_STATUS": "This order cannot be changed any more.", "PAYMENT_METHOD_NOT_ALLOWED": "This way to pay is not ready yet. Choose another one.",
+    "USER_ALREADY_EXISTS": "This username or email is already used. Log in instead.", "ORDER_NOT_FOUND": "This order was not found.", "ITEM_NOT_FOUND": "This product is no longer in your cart.",
+    "ADDRESS_NOT_COMPLETE": "Type house, street, sangkat and khan, with commas between.", "PRODUCT_NOT_FOUND": "This product was not found.",
+    "INTERNAL_ERROR": "Something went wrong. Try again.", "DOWNSTREAM_UNAVAILABLE": "The system does not answer right now. Try again in a moment.",
+    "TOO_MANY_REQUESTS": "Too many tries. Wait a minute and try again.", "VALIDATION_FAILED": "Check what you typed.", "MALFORMED_REQUEST": "Check what you typed.",
+    "INVALID_CREDENTIALS": "The username or password is not right.", "SESSION_ENDED": "You were logged out. Log in again.", "UNAUTHORIZED": "You were logged out. Log in again.",
+    "ACCESS_DENIED": "Your account cannot do this.", "STORE_ACCESS_DENIED": "Your account cannot do this.", "USER_DISABLED": "This account is turned off.",
+    "IDENTITY_PROVIDER_UNAVAILABLE": "Log in does not work right now. Try again in a moment.",
+    "VARIANT_NOT_FOUND": "This product was not found.", "NOT_FOR_SALE": "This product has no price yet.", "PRICE_NOT_AVAILABLE": "A product has no price yet.",
+    "ITEM_NOT_AVAILABLE": "A product is no longer sold.", "INSUFFICIENT_STOCK": "There are not enough pieces.",
+    "DISCOUNT_LIMIT_EXCEEDED": "This discount is above your limit. Ask a manager.", "DISCOUNT_ABOVE_LINE_TOTAL": "The discount is more than the price.",
+    "INVALID_DISCOUNT": "This discount is not valid.", "COUNT_BELOW_HELD": "A count is lower than the pieces held for orders. Count again, or finish those orders first.",
+    "INVALID_TRANSFER": "This move is not possible.", "STORE_NOT_AVAILABLE": "The shop or warehouse is not set up.", "SUPPLIER_INACTIVE": "This supplier is switched off. Ask an admin.",
+    "STOCK_NOT_FOUND": "This product has no stock yet.", "TOTAL_NOT_PAYABLE": "The total must be more than $0.", "INVALID_AMOUNT": "Use at most 2 decimals.",
+    "IDEMPOTENCY_KEY_REUSED": "This sale was already started. Clear the ticket and try again.", "CONCURRENT_MODIFICATION": "Someone changed this at the same time. Try again.",
+    "SALE_NOT_FOUND": "This sale was not found.", "NOT_YOUR_SALE": "This sale belongs to another person.", "SALE_NOT_OPEN": "This sale is closed. Start a new one.",
+    "SALE_NOT_PAID": "This sale is not paid yet.", "ALREADY_PAID": "The customer already paid.", "WRONG_PAYMENT_METHOD": "This sale uses another way to pay.",
+    "NOT_ENOUGH_CASH": "The cash is less than the total.", "EXCHANGE_RATE_NOT_SET": "The riel rate is not set. Take only dollars, or ask an admin.",
+    "WRONG_CURRENCY": "This product is priced in another currency.", "KHQR_NOT_CHECKED": "The bank did not answer, so we do not know if the customer paid. Try again.",
+    "PAYMENT_EXPIRED": "The time to pay has ended.", "PAYMENT_NOT_FOUND": "The payment is not ready yet. Try again.", "PAYMENT_NOT_OPEN": "This payment is closed.",
+    "METHOD_NOT_CONFIGURED": "KHQR is not set up yet. Take cash, or ask an admin.", "PROVIDER_UNAVAILABLE": "The bank does not answer right now. Try again.",
+    "REGISTER_INACTIVE": "The till is switched off. Ask a manager.", "REGISTER_NOT_FOUND": "The till is not set up. Ask a manager."
+  }
+}
